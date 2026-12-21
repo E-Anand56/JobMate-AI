@@ -1,0 +1,8 @@
+.env
+*.db
+*.xlsx
+__pycache__/
+.pytest_cache/
+.venv/
+exports/
+
